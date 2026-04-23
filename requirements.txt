@@ -1,0 +1,26 @@
+# --- Core / ML (Module 1) ---
+numpy>=1.24.0,<3
+pandas>=2.0.0,<3
+scikit-learn>=1.3.0,<2
+joblib>=1.3.0,<2
+
+# Optional: alternative booster to Random Forest (same module)
+xgboost>=2.0.0,<4
+
+# --- Dashboard (Module 3) ---
+customtkinter>=5.2.0,<6
+
+# --- Dashboard analytics & charts (Modules 3 & 5) ---
+matplotlib>=3.7.0,<4
+seaborn>=0.13.0,<1
+
+# --- Web dashboard option (Module 3; Tkinter needs no pip package) ---
+Flask>=3.0.0,<4
+
+# --- Export: PDF reports (Module 5) ---
+reportlab>=4.0.0,<5
+
+# --- Tests (optional runner; unittest is in the stdlib) ---
+pytest>=7.4.0,<10
+
+# Note: sqlite3, json, csv, tkinter, unittest are part of the Python standard library.
